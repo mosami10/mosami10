@@ -1,4 +1,4 @@
-# Hey, I’m Sami Jaitapkar
+# Hey, I’m Sami 
 
 Mechanical engineering graduate. Wannabe motorsport engineer. I like figuring out why things behave the way they do, then building something you can try.
 
